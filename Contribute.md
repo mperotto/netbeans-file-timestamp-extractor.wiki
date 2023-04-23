@@ -8,7 +8,7 @@ Make your changes and commit them to your branch.
 Push your branch to your forked repository.
 Open a pull request to the main repository with your changes.
 # Guidelines for contributions
-All contributions should follow our [code of conduct]
+All contributions should follow our [[code of conduct]](https://github.com/mperotto/netbeans-file-timestamp-extractor/blob/main/conduct.md)
 Please make sure your code is well-documented and easy to understand.
 Use clear and concise commit messages that explain the changes you made.
 Test your changes thoroughly before submitting them.
